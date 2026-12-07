@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OpenStudy is a simple open-source study planner and vocabulary practice app.">
+  <title>OpenStudy — Study smarter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="OpenStudy home"><span class="brand-mark">O</span> OpenStudy</a>
+    <nav><a href="#planner">Planner</a><a href="#vocabulary">Vocabulary</a><a href="#about">About</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A small open-source learning project</p>
+      <h1>Make progress<br><span>one day at a time.</span></h1>
+      <p class="intro">Plan a focused study session, practise useful English words, and keep track of what you complete.</p>
+      <a class="primary-link" href="#planner">Start planning <span aria-hidden="true">→</span></a>
+    </section>
+    <section id="planner" class="panel">
+      <div class="section-heading"><div><p class="eyebrow">01 / DAILY FOCUS</p><h2>Study planner</h2></div><span class="counter" id="task-count">0 completed</span></div>
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-input">New study task</label>
+        <input id="task-input" maxlength="100" placeholder="e.g. Practise IELTS Reading for 30 minutes" required>
+        <button type="submit">Add task</button>
+      </form>
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      <p id="empty-tasks" class="empty">Your plan is clear. Add your first task above.</p>
+    </section>
+    <section id="vocabulary" class="panel vocab-panel">
+      <div class="section-heading"><div><p class="eyebrow">02 / BUILD YOUR VOCABULARY</p><h2>Word of the day</h2></div><span class="tag">IELTS • B2–C1</span></div>
+      <div class="word-card">
+        <div><p class="word-label">TODAY'S WORD</p><h3 id="word">Sustainable</h3><p id="definition" class="definition">Able to continue over time without causing harm or using too many resources.</p><p id="example" class="example">Example: Governments should invest in sustainable transport.</p></div>
+        <button id="next-word" class="secondary" type="button">Next word ↗</button>
+      </div>
+      <p class="small-note">The vocabulary list is a starter set. Contributions that add accurate words, definitions, or examples are welcome.</p>
+    </section>
+    <section id="about" class="about">
+      <p class="eyebrow">03 / OPEN SOURCE</p><h2>Built to learn in public.</h2>
+      <p>OpenStudy is a beginner-friendly project. You can improve the interface, fix a bug, add vocabulary, or improve the documentation. Read <code>CONTRIBUTING.md</code> before opening a pull request.</p>
+    </section>
+  </main>
+  <footer><span>OpenStudy</span><span>Made for learners, improved by contributors.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
